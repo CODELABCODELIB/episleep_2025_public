@@ -1,0 +1,4 @@
+processing/data/*
+!processing/data/README.md
+statistics/data/*
+!statistics/data/README.md
